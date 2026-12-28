@@ -1,0 +1,11 @@
+{
+  "name": "KALINGORA - Premium Travel",
+  "short_name": "KALINGORA",
+  "description": "Premium chauffeur-driven car rental and travel services.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101010",
+  "theme_color": "#101010",
+  "orientation": "portrait"
+}
